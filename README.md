@@ -1,0 +1,1 @@
+# https-parlayseguro.vercel.app
